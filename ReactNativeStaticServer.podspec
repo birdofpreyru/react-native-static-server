@@ -45,7 +45,7 @@ Pod::Spec.new do |s|
   s.authors      = package["author"]
 
   s.platforms    = { :ios => min_ios_version_supported }
-  s.source       = { :git => "https://github.com/birdofpreyru/react-native-static-server.git", :tag => "#{s.version}" }
+  s.source       = { :git => "https://github.com/birdofpreyru/react-native-static-server.git", :tag => "v#{s.version}" }
 
   s.preserve_paths = 'README.md', 'package.json', 'index.js'
 
