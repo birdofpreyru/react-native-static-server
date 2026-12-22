@@ -43,10 +43,12 @@ let package = Package(
         .define("NDEBUG", .when(configuration: .release)),
       ],
       linkerSettings: [
+        .linkedFramework("AVFoundation"),
+        .linkedFramework("Photos"),
+        .linkedFramework("UniformTypeIdentifiers"),
         .linkedFramework("UIKit"),
         .linkedFramework("Foundation"),
         .linkedFramework("CoreGraphics"),
-        .linkedFramework("AVFoundation"),
       ]
     ),
   ],
