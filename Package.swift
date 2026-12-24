@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
   name: "ReactNativeStaticServer",
-  platforms: [.iOS("15.1")],
+  platforms: [.iOS("15.1"),.macCatalyst("12.0")],
   products: [
     .library(name: "ReactNativeStaticServer", targets: ["ReactNativeStaticServer"]),
   ],
@@ -14,6 +14,10 @@ let package = Package(
     .package(name: "React-GeneratedCode", path: "../../../ios"),
   ],
   targets: [
+    .binaryTarget(
+      name: "ReactNativeStaticServerPrebuilt",
+      path: "ios/build/ReactNativeStaticServerPrebuilt.xcframework",
+    ),
     .target(
       name: "ReactNativeStaticServer",
       dependencies: [
@@ -21,6 +25,7 @@ let package = Package(
         .product(name: "ReactNativeHeaders", package: "ReactNative"),
         .product(name: "ReactNativeDependenciesHeaders", package: "ReactNative"),
         .product(name: "ReactAppHeaders", package: "React-GeneratedCode"),
+        "ReactNativeStaticServerPrebuilt",
       ],
       path: ".",
       exclude: ["example", "node_modules"].filter {
@@ -49,7 +54,7 @@ let package = Package(
         .linkedFramework("UIKit"),
         .linkedFramework("Foundation"),
         .linkedFramework("CoreGraphics"),
-      ]
+      ],
     ),
   ],
   cxxLanguageStandard: .cxx20

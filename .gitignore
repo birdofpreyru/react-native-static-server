@@ -11,7 +11,10 @@
 # Xcode
 #
 build/
-*.pbxuser
+!ios/build/
+ios/build/*
+!ios/build/ReactNativeStaticServerPrebuilt.xcframework/
+*.pbxuse
 !default.pbxuser
 *.mode1v3
 !default.mode1v3

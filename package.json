@@ -18,7 +18,9 @@
     "prepare": "bob build",
     "typecheck": "tsc",
     "test": "yarn lint && yarn typecheck",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build-ios-deps": "ios/build-native-dependencies.sh",
+    "build-ios-framework": "ios/build.sh"
   },
   "keywords": [
     "react-native",
