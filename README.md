@@ -202,53 +202,17 @@ and Windows platforms; powered by [Lighttpd] server.
     - [tvOS](https://developer.apple.com/tvos) ([open issues](https://github.com/birdofpreyru/react-native-static-server/issues?q=is%3Aissue+is%3Aopen+label%3AtvOS)).
 
 
-- [CMake] is required on the build host.
+- [CMake] might be required on the build host:
 
   - When building for **Android**, [CMake] should be installed as a part of your
     _Android SDK_ (open _SDK Manager_, and look for [CMake] within
     the _SDK Tools_ tab).
 
-  - On **MacOS** you want to install [CMake] _via_ [Homebrew].
-    Beware, many recent [CMake] versions caused different build issues
-    on **MacOS**, and required additional manual actions after install
-    to make it work, in particular:
+  - When building for **iOS** / **macOS**, [CMake] is no longer needed &mdash;
+    starting with the library [v0.29.0], Lighttpd core and some other dependencies
+    are already included as pre-built, binary framework.
 
-    - [Homebrew] should have added `eval "$(/opt/homebrew/bin/brew shellenv)"'`
-      command to your `.zshrc` or `.bashrc`. Although this works for interactive terminals,
-      it might not work for sessions inside of other apps, such as XCode, therefore you might need to
-      manually create symbolic links:
-
-      ```shell
-      $ sudo ln -s $(which cmake) /usr/local/bin/cmake
-      $ sudo ln -s $(which pkg-config) /usr/local/bin/pkg-config
-      ```
-
-      For details read: https://earthly.dev/blog/homebrew-on-m1,
-      and [Issue#29](https://github.com/birdofpreyru/react-native-static-server/issues/29).
-
-    - [**CMake v3.30.0** broke the library build for iOS](https://github.com/birdofpreyru/react-native-static-server/issues/111)
-      because of a regression on CMake side, and for this reason it was marked as
-      unsupported on all platforms.
-
-    - It looks like with CMake v3.31.6&ndash;v3.31.7 it is also necessary to
-      sym-link `/usr/local/share/cmake` to point to the `share/cmake` folder of
-      the [Homebrew]-installed [CMake], like so:
-      ```sh
-      $ sudo ln -s /opt/homebrew/Cellar/cmake/3.31.6/share/cmake /usr/local/share/cmake
-      ```
-      otherwise the build will fail with
-      > _CMake Error: Could not find CMAKE_ROOT !!!_
-
-      See [Issue #130](https://github.com/birdofpreyru/react-native-static-server/issues/130) for details.
-
-    - The latest [CMake] v4.0.1 seems to work fine with the latest Xcode 16.3,
-      without the need of sym-linking mentioned under the previous point.
-
-  - On **MacOS**, the `pkg-config` dependency is also needed. You can install both via [Homebrew],
-    by executing:
-    ```shell
-    $ brew install cmake pkg-config
-    ```
+    [v0.29.0]: https://github.com/birdofpreyru/react-native-static-server/releases/tag/v0.29.0
 
 - Install the package and its peer dependencies:
   ```shell
