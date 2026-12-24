@@ -47,10 +47,16 @@
   },
   "homepage": "https://dr.pogodin.studio/docs/react-native-static-server",
   "title": "React Native Static Server",
-  "funding": {
-    "type": "github",
-    "url": "https://github.com/sponsors/birdofpreyru"
-  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/birdofpreyru"
+    },
+    {
+      "type": "individual",
+      "url": "https://dr.pogodin.studio/__api__/pay/react-native-static-server-financial-contribution"
+    }
+  ],
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

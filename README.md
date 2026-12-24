@@ -53,7 +53,9 @@
 Embedded HTTP server for [React Native] applications for Android, iOS, Mac (Catalyst),
 and Windows platforms; powered by [Lighttpd] server.
 
-[![Sponsor](https://raw.githubusercontent.com/birdofpreyru/react-native-static-server/master/.README/sponsor.svg)](https://github.com/sponsors/birdofpreyru)
+[![Sponsor via GitHub](https://raw.githubusercontent.com/birdofpreyru/react-native-static-server/master/.README/sponsor-github.svg)](https://github.com/sponsors/birdofpreyru)
+&zwnj; &zwnj; &zwnj;
+[![Contribute via Stripe](https://raw.githubusercontent.com/birdofpreyru/react-native-static-server/master/.README/contribute-stripe.svg)](https://dr.pogodin.studio/__api__/pay/react-native-static-server-financial-contribution)
 
 ### Sponsored By:
 <table>
@@ -94,6 +96,7 @@ and Windows platforms; powered by [Lighttpd] server.
 [<img width=36 src="https://avatars.githubusercontent.com/u/71085569?s=36" />](https://github.com/Lumentric)
 
 ### [Contributors](https://github.com/birdofpreyru/react-native-static-server/graphs/contributors)
+[<img width=36 src="https://avatars.githubusercontent.com/u/6176830?v=4&s=36" />](https://github.com/simoneldevig)
 [<img width=36 src="https://avatars.githubusercontent.com/u/215604547?v=4&s=36" />](https://github.com/Adam-Chan-Nika)
 [<img width=36 src="https://avatars.githubusercontent.com/u/8342701?v=4&s=36" />](https://github.com/SimplyJpk)
 [<img width=36 src="https://avatars.githubusercontent.com/u/62563469?s=36&v=4" />](https://github.com/jole141)
