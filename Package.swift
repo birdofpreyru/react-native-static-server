@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
   name: "ReactNativeStaticServer",
-  platforms: [.iOS("15.1"),.macCatalyst("12.0")],
+  platforms: [.iOS("15.1"),.macCatalyst("13.0")],
   products: [
     .library(name: "ReactNativeStaticServer", targets: ["ReactNativeStaticServer"]),
   ],
